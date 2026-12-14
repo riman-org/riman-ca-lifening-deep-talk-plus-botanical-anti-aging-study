@@ -861,5 +861,9 @@
       ],
       "conclusion": "En conclusion, LIFENING Deep Talk Plus démontre un soutien empirique solide comme alternative botanique au rétinol sur le marché canadien, particulièrement valorisé pour son rapport coût-performance (90,5 % Top-2-Box) et sa base apaisante d'Extrait d'Aloe (76,5 % d'accord). Cependant, le NPS négatif (-15,0) et les obstacles importants liés à la notoriété de la marque (82,5 %) et à l'incertitude de la puissance (91,5 %) nécessitent un pivot stratégique. Le succès dépend de l'exploitation des canaux B2B, où les professionnels esthétiques montrent une approbation plus élevée (moyenne 3,74), et du renforcement de la crédibilité via une validation clinique dirigée par des dermatologues plutôt que de compter uniquement sur les garanties réglementaires de Santé Canada, qui jouissent actuellement d'une faible confiance des consommateurs (20,5 %)."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
